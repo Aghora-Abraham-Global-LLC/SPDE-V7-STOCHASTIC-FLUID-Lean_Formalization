@@ -33,3 +33,4 @@
     sha256sum -c SHA256SUMS
     lake build && lake exe spde_v7_audit && lake env leanchecker -v SpdeV7 && python3 verify_spde_v7.py
 # SPDE-V7-STOCHASTIC-FLUID-Lean_Formalization
+# SPDE-V7-STOCHASTIC-FLUID-Lean_Formalization
