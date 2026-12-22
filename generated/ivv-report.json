@@ -1,0 +1,23 @@
+{
+  "archive": "SPDE-V7-STOCHASTIC-FLUID-Lean_Formalization",
+  "edition": "v7.7-Quad-Synced",
+  "preprint_doi": "10.5281/zenodo.25495659",
+  "preprint_status": "LIVE",
+  "software_doi": "10.5281/zenodo.25535651",
+  "lean_doi": null,
+  "tmd13_spec_doi": "10.5281/zenodo.25446698",
+  "status": "PASS",
+  "forbidden_tokens": 0,
+  "theorem_count": 130,
+  "axioms_none": 90,
+  "axioms_propext": 5,
+  "axioms_propext_quot": 35,
+  "lean_file_sha256": "66b5db32b0373c329494e55200e1eff5ee3ed06e3953321f6fdbbc02a72f38bb",
+  "dual_anchor": {
+    "external": "SHA256SUMS",
+    "preprint_registry_seal": "spde-v7.7-registry-seal.json"
+  },
+  "audit_exe_stdout": [
+    "AUDIT PASS: 130 theorems in SpdeV7 (KERNEL_ONLY, 0 sorry, 0 Classical.choice)."
+  ]
+}

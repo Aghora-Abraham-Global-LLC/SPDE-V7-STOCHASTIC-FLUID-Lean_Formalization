@@ -1,0 +1,32 @@
+{
+  "sealId": "SEAL_REG_TMD13_SPDE_V7_STOCHASTIC_FLUID_1B66C99ED240",
+  "paperId": "spde-v7-stochastic-fluid",
+  "edition": "v7.7-Quad-Synced",
+  "preprintDoi": "10.5281/zenodo.25495659",
+  "artifactFileName": "SPDE-V7-STOCHASTIC-FLUID-v7.7-QUAD-SYNCED.tex",
+  "artifactSha256": "d7d1d81a9d7b20bd1590fe9aa3ed0c3e6abcddc1ab4d9b1991e26447c192c402",
+  "token": "tmd13-ivc:797c8ae542a4367568cff95472f249e3625be2f7f88dec1259e76522f1156ef7",
+  "chA_sha256": "668ed635a91f1acdb3bbbec2f01a864481411bb9c941274ac65298d4960417a3",
+  "h106": "0x39f3f3631810d1f3a422b5aa0d4",
+  "chB_f106": "0x2b5dd5dc217139fe9a1951e9735",
+  "piDsa106": "0x0989301fbaf547d934bf66529d0",
+  "piKem106": "0x35ff9ae0ce6b2111546c5012f37",
+  "pi106": "0x033043a0e860a00a3ce90d8727b",
+  "witnessW106": "0x000000000000000544d44313357",
+  "manifestSha256": "43a78e066cf427020df629de60c10f7b9d2d826f6723dd5c70bfe79f1d271b09",
+  "sealDigestSha256": "1b66c99ed2407f0e8db1a91679d2a20bbbd1a4141fd157d19107df93f300c431",
+  "sealEnvelope": {
+    "artifactSha256": "d7d1d81a9d7b20bd1590fe9aa3ed0c3e6abcddc1ab4d9b1991e26447c192c402",
+    "authorOrcid": "0009-0004-5288-3949",
+    "directorate": "REGISTRY",
+    "edition": "v7.7-Quad-Synced",
+    "manifestSchema": "BDS-TMD13-MANIFEST-V13.2",
+    "manifestSha256": "43a78e066cf427020df629de60c10f7b9d2d826f6723dd5c70bfe79f1d271b09",
+    "paperId": "spde-v7-stochastic-fluid",
+    "payloadSha256": "668ed635a91f1acdb3bbbec2f01a864481411bb9c941274ac65298d4960417a3",
+    "preprintDoi": "10.5281/zenodo.25495659",
+    "sealSchema": "BDS-TMD13-REGISTRY-SEAL-V13.5",
+    "title": "Stochastic Fluid-Structure-Topology Interactions: Rigorous Homogenization, Lasry-Lions Control of Fractional SPDEs, Zero-GC Kunita-Tao-Unmani Flow, and O(E) Hodge-Kunita-Ghulam DEC Cleaning",
+    "token": "tmd13-ivc:797c8ae542a4367568cff95472f249e3625be2f7f88dec1259e76522f1156ef7"
+  }
+}

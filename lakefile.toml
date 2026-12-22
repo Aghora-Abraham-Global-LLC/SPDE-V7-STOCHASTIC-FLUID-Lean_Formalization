@@ -1,0 +1,11 @@
+name = "SpdeV7"
+version = "1.0.0"
+defaultTargets = ["SpdeV7", "spde_v7_audit"]
+
+[[lean_lib]]
+name = "SpdeV7"
+
+[[lean_exe]]
+name = "spde_v7_audit"
+root = "SpdeV7Audit"
+supportInterpreter = true

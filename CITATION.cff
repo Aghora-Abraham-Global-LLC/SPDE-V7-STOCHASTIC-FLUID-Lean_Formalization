@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Stochastic Fluid-Structure-Topology Interactions: Rigorous Homogenization, Lasry-Lions Control of Fractional SPDEs, Zero-GC Kunita-Tao-Unmani Flow, and O(E) Hodge-Kunita-Ghulam DEC Cleaning (Version 7.7, v7.7-Quad-Synced) - Lean 4.36.0 Archive"
+message: "Cite the accompanying live preprint (10.5281/zenodo.25495659) and companion software archive (10.5281/zenodo.25535651)."
+type: software
+version: "7.7.0"
+date-released: "2026-12-22"
+license: CC-BY-4.0
+authors:
+  - family-names: Ghulam-e-Shah-e-Unmani
+    given-names: Arya Arunachala Ananda
+    orcid: "https://orcid.org/0009-0004-5288-3949"
+    affiliation: "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC"

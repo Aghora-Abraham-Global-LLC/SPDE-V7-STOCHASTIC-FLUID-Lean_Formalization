@@ -1,0 +1,85 @@
+{
+  "title": "Stochastic Fluid-Structure-Topology Interactions: Rigorous Homogenization, Lasry-Lions Control of Fractional SPDEs, Zero-GC Kunita-Tao-Unmani Flow, and O(E) Hodge-Kunita-Ghulam DEC Cleaning (Version 7.7, v7.7-Quad-Synced) - Lean 4.36.0 Formal Verification Archive",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "version": "7.7.0",
+  "creators": [
+    {
+      "name": "Ghulam-e-Shah-e-Unmani, Arya Arunachala Ananda",
+      "affiliation": "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC",
+      "orcid": "0009-0004-5288-3949"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25495659",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25535651",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23280282",
+      "relation": "continues",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23283888",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25448229",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25492654",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25494586",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25458920",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25446698",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25377586",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24496435",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "keywords": [
+    "Lean 4.36.0",
+    "KERNEL_ONLY",
+    "SPDE v7.7",
+    "Kunita-Tao-Unmani",
+    "Hodge-Kunita-Ghulam",
+    "Pythagorean Sp(4,Q)",
+    "Warped DEC CSR",
+    "Lasry-Lions Moreau",
+    "Dual-Solinas D106",
+    "Mirzakhani V2,1",
+    "Richardson ZNE",
+    "TMD-Hash v13.0",
+    "LEAN-SCOPE-01"
+  ]
+}
